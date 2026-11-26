@@ -1,0 +1,17 @@
+.ea-tema-admin .ea-intro { max-width: 760px; font-size: 14px; }
+.ea-tema-admin .ea-ayuda { max-width: 760px; margin-bottom: 14px; }
+.ea-tema-admin .dashicons { vertical-align: middle; }
+.ea-tema-admin .button .dashicons { line-height: 1.1; font-size: 16px; width: 16px; height: 16px; }
+
+.ea-bloque { max-width: 1100px; margin: 0 0 14px; background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #002AFF; border-radius: 2px; }
+.ea-bloque.is-inactivo { border-left-color: #a7aaad; opacity: .75; }
+.ea-bloque__cabeza { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid #f0f0f1; flex-wrap: wrap; }
+.ea-bloque__nombre { font-weight: 600; flex: 1 1 260px; }
+.ea-bloque__activo { white-space: nowrap; }
+.ea-bloque__acciones { display: inline-flex; gap: 4px; margin-left: auto; }
+.ea-bloque__cuerpo { padding: 10px 12px 12px; }
+.ea-bloque .CodeMirror { height: 340px; border: 1px solid #dcdcde; }
+.ea-bloque.is-plegado .ea-bloque__cuerpo { display: none; }
+.ea-bloque.is-plegado .ea-plegar .dashicons { transform: rotate(-90deg); }
+.ea-plegar { text-decoration: none; color: #50575e; }
+.ea-pre { max-width: 1100px; padding: 10px 12px; background: #fff; border: 1px solid #dcdcde; overflow-x: auto; }

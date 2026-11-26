@@ -1,0 +1,71 @@
+/* MODO CLARO · HEADER (bloque .ea-root)
+   Solo se activa con <html data-theme="light">. No toca el modo oscuro. */
+
+html[data-theme="light"] .ea-root {
+  --ea-texto: #0B1035;                   /* Texto principal (azul casi negro) */
+  --ea-texto-suave: #4A5078;             /* Texto secundario */
+  --ea-linea: rgba(0, 6, 135, .12);      /* Líneas finas */
+  --ea-claro-suave: #F3F5FF;             /* Fondos suaves (barra superior, nav, burger) */
+  --ea-claro-borde: rgba(0, 42, 255, .22);
+}
+html[data-theme="light"] .ea-root a:focus-visible,
+html[data-theme="light"] .ea-root button:focus-visible { outline-color: var(--ea-brillante); }
+
+/* Barra de anuncios: tinte azul muy claro */
+html[data-theme="light"] .ea-root .ea-topbar { background: var(--ea-claro-suave); }
+html[data-theme="light"] .ea-root .ea-topbar__arrow:hover { color: var(--ea-brillante); background-color: rgba(0, 42, 255, .08); }
+html[data-theme="light"] .ea-root .ea-ticker__marca { background: var(--ea-naranja); }
+html[data-theme="light"] .ea-root .ea-ticker__msg a { color: var(--ea-brillante); }
+html[data-theme="light"] .ea-root .ea-ticker__msg a:hover { color: var(--ea-azul); }
+
+/* Barra principal: blanca, resplandores convertidos en tinte sutil */
+html[data-theme="light"] .ea-root .ea-header {
+  background: #FFFFFF;
+  box-shadow: 0 1px 0 var(--ea-linea);
+  transition: box-shadow .4s ease;
+}
+html[data-theme="light"] .ea-root.is-scrolled .ea-header { box-shadow: 0 10px 30px rgba(0, 6, 135, .10); }
+html[data-theme="light"] .ea-root .ea-header::before {
+  background:
+    radial-gradient(520px 150px at 12% 120%, rgba(60, 0, 128, .06), transparent 70%),
+    radial-gradient(560px 160px at 88% -30%, rgba(0, 42, 255, .07), transparent 70%);
+}
+
+/* Logo en azul corporativo */
+html[data-theme="light"] .ea-root .ea-logo { color: var(--ea-azul); }
+html[data-theme="light"] .ea-root .ea-logo:hover { filter: drop-shadow(0 0 10px rgba(0, 42, 255, .35)); }
+
+/* Navegación: marco suave; el indicador conserva el tono de cada enlace, con sombra en vez de resplandor */
+html[data-theme="light"] .ea-root .ea-nav-marco { background: linear-gradient(90deg, rgba(0, 42, 255, .35), rgba(60, 0, 128, .35)); }
+html[data-theme="light"] .ea-root .ea-nav { background: linear-gradient(90deg, #F8F9FF, #EEF1FF); }
+html[data-theme="light"] .ea-root .ea-nav__pill { box-shadow: 0 6px 16px rgba(var(--ea-tono-rgb, 0, 42, 255), .35); }
+
+/* Botón principal: azul (como la referencia) */
+html[data-theme="light"] .ea-root .ea-cta,
+html[data-theme="light"] .ea-root .ea-cta:hover,
+html[data-theme="light"] .ea-root .ea-cta:focus { color: #FFFFFF; }
+html[data-theme="light"] .ea-root .ea-cta::before { background: var(--ea-brillante); box-shadow: 0 8px 20px rgba(0, 42, 255, .28); }
+html[data-theme="light"] .ea-root .ea-cta:hover::before { background: var(--ea-azul); box-shadow: 0 10px 26px rgba(0, 6, 135, .32); }
+
+/* Switch: sol activo en naranja */
+html[data-theme="light"] .ea-root .ea-tema::before { border-color: var(--ea-claro-borde); background: var(--ea-claro-suave); }
+html[data-theme="light"] .ea-root .ea-tema:hover::before { box-shadow: 0 4px 14px rgba(0, 42, 255, .18); }
+html[data-theme="light"] .ea-root .ea-tema__thumb { transform: translateX(0) skewX(var(--ea-sesgo)); background: var(--ea-naranja); box-shadow: 0 4px 12px rgba(249, 151, 0, .45); }
+html[data-theme="light"] .ea-root .ea-tema__ico--sol { color: var(--ea-azul); }
+html[data-theme="light"] .ea-root .ea-tema__ico--luna { color: var(--ea-texto-suave); }
+html[data-theme="light"] .ea-root .ea-tema--flotante::before { background: rgba(255, 255, 255, .96); box-shadow: 0 8px 22px rgba(0, 6, 135, .18); }
+
+/* Hamburguesa */
+html[data-theme="light"] .ea-root .ea-burger,
+html[data-theme="light"] .ea-root .ea-burger:hover,
+html[data-theme="light"] .ea-root .ea-burger:focus { border-color: var(--ea-claro-borde); background-color: var(--ea-claro-suave); }
+html[data-theme="light"] .ea-root .ea-burger:hover { box-shadow: 0 4px 14px rgba(0, 42, 255, .18); }
+
+/* Panel móvil: blanco con degradado azul muy suave (el marcador conserva el tono de cada enlace) */
+html[data-theme="light"] .ea-root .ea-panel {
+  background:
+    radial-gradient(360px 280px at 0% 100%, rgba(60, 0, 128, .08), transparent 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #EEF1FF 100%);
+}
+html[data-theme="light"] .ea-root .ea-panel__link.is-active::before,
+html[data-theme="light"] .ea-root .ea-panel__link:hover::before { box-shadow: none; }

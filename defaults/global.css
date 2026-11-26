@@ -1,0 +1,3 @@
+/* MODO CLARO · GLOBAL
+   Fondo de la página en modo claro. Agrega aquí lo que aplique a todo el sitio. */
+html[data-theme="light"] body { background-color: #FFFFFF; }
